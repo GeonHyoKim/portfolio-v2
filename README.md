@@ -1,9 +1,24 @@
-# Portfolio V2.8
+# 김건효 | Personal Portfolio
 
-index.html을 브라우저에서 열어 확인합니다. profile.jpg는 같은 폴더에 유지합니다.
+다양한 경험을 바탕으로 새로운 가능성에 도전합니다.
 
-기술 카드, 프로젝트 펼치기, 경력 타임라인, 연락처 복사 기능을 추가했습니다. 프로젝트별 개인 기여도 및 성과는 확인 후 보완합니다.
+IT 전공과 실무 경험을 기반으로 개발, 데이터, 시스템 운영 등 다양한 역량을 쌓아가고 있습니다.
 
-GitHub Pages 배포 시 신규 저장소에 파일을 올리고 Pages 설정을 활성화합니다. 기존 저장소는 수정하지 않습니다.
+## Portfolio
 
-SQLD 취득 표기는 2026.12.04 이후 공식 취득 확인 후 공개할 것.
+**[웹 포트폴리오 바로가기](https://geonhyokim.github.io/portfolio-v2/)**
+
+- About Me — 기본 정보 및 자격증
+- Career — 실무 경험 및 경력
+- Skills — 기술 역량
+- Projects — 주요 프로젝트
+- Activities — 교육 및 리더십 활동
+
+## Tech Stack
+
+HTML · CSS · JavaScript · GitHub Pages
+
+## Contact
+
+- Email: [rlarjsgy69@naver.com](mailto:rlarjsgy69@naver.com)
+- GitHub: [GeonHyoKim](https://github.com/GeonHyoKim)
